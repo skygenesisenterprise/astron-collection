@@ -165,3 +165,4 @@ skills-lock.json
 
 *.sqlite3
 *.sqlite3-*
+data/
